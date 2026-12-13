@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>14 Desember — Buat Dwi Wahyu Nurhandayani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Latar Gradasi Lembut & Ambient -->
+  <div class="bg-mesh"></div>
+  <div class="floating-layer" id="floating-layer" aria-hidden="true"></div>
+
+  <!-- Layar Pembuka Scanner -->
+  <section id="intro-screen" class="intro-screen">
+    <div class="soft-panel intro-box">
+      <span class="soft-badge">✦ 14 Desember · Special Day ✦</span>
+      <h1 class="intro-title">
+        <span class="intro-line-1">Ada suatu kejutan yang spesial buat</span>
+        <span class="intro-line-2 name-slot">Dwi Wahyu Nurhandayani</span>
+      </h1>
+      <p class="intro-copy">
+        Tempel dan tahan jari kamu sebentar ya, biar halaman kecil ini kebuka pelan-pelan buat kamu.
+      </p>
+
+      <div class="scanner-area">
+        <button type="button" id="scan-btn" class="scanner-pad" aria-label="Tahan untuk scan">
+          <span class="scanner-ring"></span>
+          <span class="scanner-fill" id="scan-fill"></span>
+          <span class="scanner-beam"></span>
+          <span class="scanner-glyph">🤍</span>
+        </button>
+        <p id="scan-status" class="scanner-label">Tahan di sini ya (0%)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Konten Utama -->
+  <main id="main-content" class="container hidden">
+    <!-- Hero + Tanggal 14 -->
+    <header class="soft-panel card-hero">
+      <div class="top-bar">
+        <span class="soft-pill">14 Desember</span>
+        <button type="button" id="music-toggle" class="soft-btn">▶ Putar Lagu</button>
+      </div>
+
+      <div class="hero-flex">
+        <div class="hero-text">
+          <p class="kicker">Today Is All About You</p>
+          <h1 class="hero-title">
+            <span class="hero-line-1">Happy Birthday</span>
+            <span class="hero-line-2"><span class="name-slot">Dwi Wahyu Nurhandayani</span> 🌸</span>
+          </h1>
+          <p class="lead">
+            Semoga hari ini dan hari-hari setelahnya selalu penuh rasa hangat, tenang, dan hal-hal baik yang bikin kamu senyum.
+          </p>
+        </div>
+
+        <div class="date-keepsake" aria-label="Tanggal 14 Desember">
+          <span class="keepsake-sub">DESEMBER</span>
+          <strong class="keepsake-num">14</strong>
+          <span class="keepsake-note">hari spesialmu</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Wish & Kue Tumpuk 3 (1 Lilin + Efek Percikan Meletus) -->
+    <section class="soft-panel card-wish">
+      <div class="card-head">
+        <div>
+          <p class="kicker">A Quiet Wish</p>
+          <h2 class="wish-title">
+            <span>Pejamkan mata &amp;</span>
+            <span>bikin harapan</span>
+          </h2>
+        </div>
+        <span class="soft-hint">Tap lilin buat tiup 🌬️</span>
+      </div>
+
+      <div class="wish-stage">
+        <button type="button" id="cake-box" class="wish-cake-btn" aria-label="Tiup lilin kue ulang tahun">
+          <span class="orb-halo" id="cake-glow"></span>
+          <span class="puff-smoke" id="puff-smoke" aria-hidden="true"></span>
+
+          <svg class="cake-svg" viewBox="0 0 220 195" width="216" height="190" aria-hidden="true">
+            <defs>
+              <linearGradient id="tier1Grad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#f7c4d4" />
+                <stop offset="50%" stop-color="#f2b1c5" />
+                <stop offset="100%" stop-color="#e397b0" />
+              </linearGradient>
+              <linearGradient id="tier2Grad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#fbd5e1" />
+                <stop offset="50%" stop-color="#f7c5d5" />
+                <stop offset="100%" stop-color="#ebadc2" />
+              </linearGradient>
+              <linearGradient id="tier3Grad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ffe6ee" />
+                <stop offset="50%" stop-color="#fcd7e4" />
+                <stop offset="100%" stop-color="#f2bfd1" />
+              </linearGradient>
+              <linearGradient id="plateGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="100%" stop-color="#f4e6ee" />
+              </linearGradient>
+              <linearGradient id="flameGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fffce6" />
+                <stop offset="60%" stop-color="#ffbe4f" />
+                <stop offset="100%" stop-color="#f28577" />
+              </linearGradient>
+            </defs>
+
+            <!-- Bayangan & piring bawah -->
+            <ellipse cx="110" cy="175" rx="92" ry="7.5" fill="rgba(142, 96, 118, 0.14)" />
+            <rect x="24" y="165" width="172" height="9" rx="4.5" fill="url(#plateGrad)" stroke="rgba(229, 138, 156, 0.28)" stroke-width="1" />
+
+            <!-- Tingkat 1 (bawah) -->
+            <rect x="38" y="128" width="144" height="37" rx="9" fill="url(#tier1Grad)" />
+            <path d="M38 136 Q56 142 74 136 T110 136 T146 136 T182 136" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="2.6" stroke-linecap="round" />
+
+            <!-- Tingkat 2 (tengah) -->
+            <rect x="55" y="94" width="110" height="34" rx="9" fill="url(#tier2Grad)" />
+            <path d="M55 102 Q68.75 107.5 82.5 102 T110 102 T137.5 102 T165 102" fill="none" stroke="rgba(255, 255, 255, 0.9)" stroke-width="2.6" stroke-linecap="round" />
+
+            <!-- Tingkat 3 (atas) -->
+            <rect x="74" y="63" width="72" height="31" rx="9" fill="url(#tier3Grad)" />
+            <path d="M74 70 Q83 75 92 70 T110 70 T128 70 T146 70" fill="none" stroke="rgba(255, 255, 255, 0.95)" stroke-width="2.6" stroke-linecap="round" />
+
+            <!-- Sprinkle kecil di tiap tingkat -->
+            <circle cx="56" cy="151" r="2.2" fill="#fff8fa" />
+            <circle cx="88" cy="154" r="2.2" fill="#fff8fa" />
+            <circle cx="132" cy="154" r="2.2" fill="#fff8fa" />
+            <circle cx="164" cy="151" r="2.2" fill="#fff8fa" />
+            <circle cx="74" cy="116" r="2" fill="#fff8fa" />
+            <circle cx="110" cy="118" r="2" fill="#fff8fa" />
+            <circle cx="146" cy="116" r="2" fill="#fff8fa" />
+            <circle cx="92" cy="83" r="1.8" fill="#fff8fa" />
+            <circle cx="128" cy="83" r="1.8" fill="#fff8fa" />
+
+            <!-- Lilin tunggal di tengah -->
+            <rect x="105.5" y="34" width="9" height="29" rx="4.5" fill="#fff9fb" stroke="rgba(207, 109, 130, 0.35)" stroke-width="1" />
+            <path d="M106 42 L114 38 M106 50 L114 46 M106 58 L114 54" stroke="#e58a9c" stroke-width="2" stroke-linecap="round" />
+
+            <!-- Api lilin -->
+            <g id="flame" class="svg-flame">
+              <path
+                d="M110 11 C115.5 17.5 116.5 24 110 30.5 C103.5 24 104.5 17.5 110 11 Z"
+                fill="url(#flameGrad)"
+              />
+              <ellipse cx="110" cy="23" rx="2.4" ry="4.2" fill="#fffdf2" opacity="0.88" />
+            </g>
+          </svg>
+        </button>
+        <p id="wish-status" class="wish-caption">Apinya lagi nyala hangat — ucapkan wish kamu dulu ya ✨</p>
+      </div>
+    </section>
+
+    <!-- Little Notes -->
+    <section class="soft-panel card-notes">
+      <div class="card-head">
+        <div>
+          <p class="kicker">Small Reminders</p>
+          <h2>Little Notes</h2>
+        </div>
+        <button type="button" id="random-note-btn" class="soft-btn">Acak 🎲</button>
+      </div>
+
+      <div class="chip-row" id="notes-buttons"></div>
+
+      <div class="journal-sheet" id="note-display">
+        Pilih salah satu catatan kecil di atas ya, aku buatin khusus buat kamu tercinta.
+      </div>
+    </section>
+
+    <!-- Little Frames -->
+    <section class="soft-panel card-frames">
+      <div class="card-head">
+        <div>
+          <p class="kicker">Scrapbook Gallery</p>
+          <h2>Little Frames</h2>
+        </div>
+        <span class="soft-hint">Klik buat buka &amp; zoom</span>
+      </div>
+
+      <div class="gallery-grid" id="photo-grid"></div>
+    </section>
+
+    <!-- Mini Soundtrack -->
+    <section class="soft-panel card-music">
+      <div class="card-head">
+        <div>
+          <p class="kicker">Soft Playlist</p>
+          <h2>Dengerin sambil baca ya</h2>
+        </div>
+      </div>
+      <div class="playlist-wrap" id="track-list"></div>
+    </section>
+
+    <!-- Surat Pendek -->
+    <section class="soft-panel card-letter">
+      <p class="kicker">For You</p>
+      <h2>Happy Level Up Day, <span class="name-slot">Dwi Wahyu Nurhandayani</span> ✨</h2>
+      <div class="letter-body">
+        <p>
+          Happy level up day ya, <span class="name-slot">Dwi Wahyu Nurhandayani</span>! Make a wish dulu buat hari spesialmu—umur kamu bertambah satu tahun, semoga kamu selalu sehat, makin dewasa, dan apa pun yang kamu inginkan pelan-pelan bisa jadi nyata.
+        </p>
+        <p>
+          Terima kasih udah sekuat ini dan bertahan sejauh ini, padahal banyak hal yang sudah kamu laluin dan masih banyak hal yang belum kamu laluin. Semakin dewasa semakin banyak juga rintangannya, tapi nggak apa-apa karena ada aku dan orang-orang yang sayang sama kamu. Apapun susahnya, sedihnya, atau senangnya, pelan-pelan kita nikmatin dan syukuri ya.
+        </p>
+        <p>
+          Apalagi sekarang kamu habis kena musibah jari kaki yang harus dioperasi—semoga operasinya lancar, lukanya cepat pulih, dan sakitnya lekas hilang. Semoga banyak kebahagiaan yang kembali dari hari ini, semua harapan yang diinginkan jadi kenyataan, dan harimu jauh lebih menyenangkan sesuai harapanmu.
+        </p>
+        <p class="letter-sign">
+          Sekali lagi selamat ulang tahun ya, terima kasih sudah kuat walaupun awalnya dikuat-kuatin aja—ke depannya harus selalu kuat, ceria, dan bahagia ya 🌷💗✨
+        </p>
+      </div>
+    </section>
+
+    <!-- Galaksi Hati Partikel Lembut (Tema Pastel) -->
+    <section class="soft-panel card-galaxy">
+      <div class="card-head">
+        <div>
+          <p class="kicker">Soft Starlight</p>
+          <h2 class="galaxy-title">
+            <span>Orbit Kecil Buat</span>
+            <span class="galaxy-name name-slot">Dwi Wahyu Nurhandayani</span>
+          </h2>
+        </div>
+        <button type="button" id="toggle-galaxy-btn" class="soft-btn">Sparkle ✨</button>
+      </div>
+
+      <div class="galaxy-stage">
+        <canvas id="galaxy-heart-canvas" class="galaxy-canvas"></canvas>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <p>14 Desember · Dibuat dengan sepenuh hati khusus buat Dwi Wahyu Nurhandayani 🤎</p>
+    </footer>
+  </main>
+
+  <!-- Lightbox Foto -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button type="button" id="lightbox-close" class="lightbox-x" aria-label="Tutup">✕</button>
+    <figure class="lightbox-frame">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <canvas id="confetti-canvas"></canvas>
+  <audio id="bg-audio" preload="metadata" loop>
+    <source src="assets/audio/Bazzi%20-%20Beautiful%20(feat.%20Camila%20Cabello).mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
